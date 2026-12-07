@@ -1,153 +1,153 @@
 {
   "repo": "pallets/click",
-  "generated_at": "2026-11-30T18:37:35.123308+00:00",
+  "generated_at": "2026-12-07T18:42:36.106220+00:00",
   "methodology": "DORA four keys + a DX Core 4-inspired Speed/Effectiveness/Quality/Impact breakdown, computed from public GitHub PR, Actions, and Issues data. Independent, unaffiliated reimplementation for portfolio/demo purposes.",
   "dora": {
-    "lead_time_for_changes_hours": 18.5675,
+    "lead_time_for_changes_hours": 18.46125,
     "lead_time_rating": "Elite",
-    "deployment_frequency_per_week": 16.633627949264454,
+    "deployment_frequency_per_week": 16.57780971246869,
     "deployment_frequency_rating": "Elite",
-    "change_failure_rate_pct": 0.6,
+    "change_failure_rate_pct": 0.7,
     "change_failure_rate_rating": "Elite",
     "mttr_hours": 8067.580833333333,
     "mttr_rating": "Low",
     "sample_size": {
-      "merged_prs": 291,
-      "completed_workflow_runs": 156,
+      "merged_prs": 290,
+      "completed_workflow_runs": 146,
       "incidents": 53
     }
   },
   "core4": {
     "speed": {
-      "median_cycle_time_hours": 18.5675,
-      "pr_throughput_per_week": 0.4868601187963056
+      "median_cycle_time_hours": 18.46125,
+      "pr_throughput_per_week": 0.4851870599688269
     },
     "effectiveness": {
-      "deployment_frequency_per_week": 16.633627949264454
+      "deployment_frequency_per_week": 16.57780971246869
     },
     "quality": {
-      "change_failure_rate_pct": 0.6,
-      "revert_rate_pct": 0.0
+      "change_failure_rate_pct": 0.7,
+      "revert_rate_pct": 0.3
     },
     "impact": {
-      "pct_prs_linked_to_issue": 45.0,
+      "pct_prs_linked_to_issue": 44.5,
       "note": "Proxy metric -- real Impact scoring needs planning-tool data (Jira/Linear), not just Git."
     }
   },
   "ai_impact": {
     "ai_assisted_pr_count": 0,
-    "non_ai_pr_count": 291,
+    "non_ai_pr_count": 290,
     "pct_prs_ai_assisted": 0.0,
     "median_cycle_time_hours_ai_assisted": null,
-    "median_cycle_time_hours_non_ai": 18.5675,
+    "median_cycle_time_hours_non_ai": 18.46125,
     "cycle_time_delta_pct": null,
     "note": "Positive delta = AI-flagged PRs took longer to merge; negative = faster. Detection is keyword/label-based and will miss undisclosed AI usage."
   },
   "recent_prs": [
     {
-      "number": 3918,
-      "title": "The parameter receives an open file object, not a path",
-      "merged_at": "2026-11-12T16:33:06Z",
-      "created_at": "2026-11-12T10:30:46Z",
-      "html_url": "https://github.com/pallets/click/pull/3918"
+      "number": 3919,
+      "title": "Run the short stress jobs nightly, separate them from long tests",
+      "merged_at": "2026-11-15T02:34:27Z",
+      "created_at": "2026-11-12T11:02:16Z",
+      "html_url": "https://github.com/pallets/click/pull/3919"
     },
     {
-      "number": 3920,
-      "title": "Drop support for Python 3.10",
-      "merged_at": "2026-11-12T16:38:08Z",
-      "created_at": "2026-11-12T12:58:26Z",
-      "html_url": "https://github.com/pallets/click/pull/3920"
+      "number": 3921,
+      "title": "Python 3.11 cleanups",
+      "merged_at": "2026-11-16T17:03:41Z",
+      "created_at": "2026-11-14T11:04:18Z",
+      "html_url": "https://github.com/pallets/click/pull/3921"
     },
     {
-      "number": 3917,
-      "title": "Document `catch_exceptions` in the testing guide",
-      "merged_at": "2026-11-13T06:34:29Z",
-      "created_at": "2026-11-12T10:16:14Z",
-      "html_url": "https://github.com/pallets/click/pull/3917"
+      "number": 2515,
+      "title": "Reduce click contrib",
+      "merged_at": "2023-06-30T19:58:33Z",
+      "created_at": "2023-05-14T00:07:41Z",
+      "html_url": "https://github.com/pallets/click/pull/2515"
     },
     {
-      "number": 3912,
-      "title": "Add missing link to #3818 and fix release date",
-      "merged_at": "2026-11-07T14:58:20Z",
-      "created_at": "2026-11-07T04:39:38Z",
-      "html_url": "https://github.com/pallets/click/pull/3912"
+      "number": 3695,
+      "title": "Mark clearly functions private status. Deprecated Python 2 utilities.",
+      "merged_at": "2026-07-17T19:24:58Z",
+      "created_at": "2026-07-16T20:32:38Z",
+      "html_url": "https://github.com/pallets/click/pull/3695"
     },
     {
-      "number": 3902,
-      "title": "Help pages no longer break a line within a hyphenated word",
-      "merged_at": "2026-11-12T16:28:55Z",
-      "created_at": "2026-11-02T07:12:01Z",
-      "html_url": "https://github.com/pallets/click/pull/3902"
+      "number": 3631,
+      "title": "Release version 8.4.2",
+      "merged_at": "2026-06-26T16:08:02Z",
+      "created_at": "2026-06-24T06:22:43Z",
+      "html_url": "https://github.com/pallets/click/pull/3631"
     },
     {
-      "number": 3896,
-      "title": "Add `context_settings` parameter to `CliRunner.invoke`",
-      "merged_at": "2026-11-06T17:50:07Z",
-      "created_at": "2026-10-26T09:56:27Z",
-      "html_url": "https://github.com/pallets/click/pull/3896"
+      "number": 3563,
+      "title": "Merge `stable` into `main` after `CHANGES` rST to Markdown conversion",
+      "merged_at": "2026-06-07T03:59:47Z",
+      "created_at": "2026-06-06T06:12:59Z",
+      "html_url": "https://github.com/pallets/click/pull/3563"
     },
     {
-      "number": 3898,
-      "title": "Document Click UI scope and direction",
-      "merged_at": "2026-11-06T17:56:05Z",
-      "created_at": "2026-10-29T08:02:28Z",
-      "html_url": "https://github.com/pallets/click/pull/3898"
+      "number": 3446,
+      "title": "Fix dev version 8.4.1",
+      "merged_at": "2026-05-17T20:20:19Z",
+      "created_at": "2026-05-17T20:19:24Z",
+      "html_url": "https://github.com/pallets/click/pull/3446"
     },
     {
-      "number": 3910,
-      "title": "Merge stable into main",
-      "merged_at": "2026-11-06T17:48:12Z",
-      "created_at": "2026-11-06T17:41:11Z",
-      "html_url": "https://github.com/pallets/click/pull/3910"
+      "number": 3436,
+      "title": "Release 8.4.0",
+      "merged_at": "2026-05-17T05:15:42Z",
+      "created_at": "2026-05-16T16:47:35Z",
+      "html_url": "https://github.com/pallets/click/pull/3436"
     },
     {
-      "number": 3909,
-      "title": "Add Python 3.15 to the test matrix",
-      "merged_at": "2026-11-06T17:49:02Z",
-      "created_at": "2026-11-06T07:15:32Z",
-      "html_url": "https://github.com/pallets/click/pull/3909"
+      "number": 3264,
+      "title": "Add missing PR to changelog.",
+      "merged_at": "2026-03-15T05:28:55Z",
+      "created_at": "2026-03-15T05:28:37Z",
+      "html_url": "https://github.com/pallets/click/pull/3264"
     },
     {
-      "number": 3911,
-      "title": "Merge stable into main",
-      "merged_at": "2026-11-06T17:58:15Z",
-      "created_at": "2026-11-06T17:56:58Z",
-      "html_url": "https://github.com/pallets/click/pull/3911"
+      "number": 3109,
+      "title": "Release version 8.3.1",
+      "merged_at": "2025-11-15T20:46:36Z",
+      "created_at": "2025-10-15T04:28:41Z",
+      "html_url": "https://github.com/pallets/click/pull/3109"
     },
     {
-      "number": 3906,
-      "title": "Bump `pypa/gh-action-pypi-publish` to `v1.14.3`",
-      "merged_at": "2026-11-05T13:51:55Z",
-      "created_at": "2026-11-05T11:37:56Z",
-      "html_url": "https://github.com/pallets/click/pull/3906"
+      "number": 3112,
+      "title": "Very short description of exit codes and how to access them",
+      "merged_at": "2025-10-20T18:46:20Z",
+      "created_at": "2025-10-19T05:14:35Z",
+      "html_url": "https://github.com/pallets/click/pull/3112"
     },
     {
-      "number": 3905,
-      "title": "Remove issue and PR references outside the changelog",
-      "merged_at": "2026-11-06T05:15:18Z",
-      "created_at": "2026-11-05T10:41:15Z",
-      "html_url": "https://github.com/pallets/click/pull/3905"
+      "number": 3122,
+      "title": "Document help page exit codes",
+      "merged_at": "2025-10-23T15:53:17Z",
+      "created_at": "2025-10-22T17:21:55Z",
+      "html_url": "https://github.com/pallets/click/pull/3122"
     },
     {
-      "number": 3878,
-      "title": "Print `\\x04` and `\\x1a` input bytes as `^D` and `^Z` in `CliRunner`",
-      "merged_at": "2026-11-06T05:58:36Z",
-      "created_at": "2026-09-24T06:46:22Z",
-      "html_url": "https://github.com/pallets/click/pull/3878"
+      "number": 3008,
+      "title": "Revert \"Revert \"Merge Stable into master\"\"",
+      "merged_at": "2025-07-22T10:23:06Z",
+      "created_at": "2025-07-22T10:22:16Z",
+      "html_url": "https://github.com/pallets/click/pull/3008"
     },
     {
-      "number": 3897,
-      "title": "Add a standalone application guide for Nuitka",
-      "merged_at": "2026-11-06T06:02:02Z",
-      "created_at": "2026-10-27T14:07:00Z",
-      "html_url": "https://github.com/pallets/click/pull/3897"
+      "number": 2924,
+      "title": "Convert options docs to md.",
+      "merged_at": "2025-05-18T09:38:22Z",
+      "created_at": "2025-05-18T09:37:49Z",
+      "html_url": "https://github.com/pallets/click/pull/2924"
     },
     {
-      "number": 3901,
-      "title": "Stop passing a deprecated command's help text through `gettext`",
-      "merged_at": "2026-11-04T18:53:30Z",
-      "created_at": "2026-10-31T12:41:16Z",
-      "html_url": "https://github.com/pallets/click/pull/3901"
+      "number": 3908,
+      "title": "Release 8.5.1",
+      "merged_at": "2026-11-06T17:37:27Z",
+      "created_at": "2026-11-06T06:26:51Z",
+      "html_url": "https://github.com/pallets/click/pull/3908"
     }
   ]
 }
